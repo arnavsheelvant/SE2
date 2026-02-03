@@ -5,7 +5,7 @@ int main() {
 
     printf("Enter two integers: ");
     scanf("%d %d", &a, &b);
-    //hi im the change
+    //hi im the news change
     sum = a + b;
     diff = a - b;
     prod = a * b;
